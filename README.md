@@ -95,6 +95,8 @@ plt.show()
 
 ### Output:
 
+<img width="721" height="411" alt="image" src="https://github.com/user-attachments/assets/e6a0f62f-26ad-4c85-a4ee-fa271dbd80f5" />
+<img width="982" height="728" alt="image" src="https://github.com/user-attachments/assets/b1b8963e-bcaa-4309-9b06-0685d41b88c6" />
 
 
 ### Result:
